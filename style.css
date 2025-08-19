@@ -1,0 +1,428 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+
+height: 50px;
+background-color: #01411c;
+color: white;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding-left: 30px;
+padding-right: 30px;
+
+}
+
+.hover:hover{
+
+color: #09f66c ;
+    
+}
+
+.navlogo{
+
+  height: 50px;
+
+}
+
+.logo{
+
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+.logo img {
+
+    height: 70%;
+    width: 60px;
+    border: 1px solid white;
+   
+    /* margin-right: 700px; */
+ 
+}
+
+.nav-content a {
+
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 1s;
+
+}
+.slider{
+    margin-top: 30px;
+    background-color: rgb(248, 248, 248);
+}
+
+.founder{
+
+margin-top: 30px;
+height: 300px;
+background-color: rgb(248, 248, 248);
+display: flex;
+justify-content: center;
+
+}
+.founder-info{
+
+padding-top: 30px;
+display: flex;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+
+}
+
+.founder-info img {
+
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+
+}
+.founder-info p {
+ margin-top: 30px;
+    width: 1100px;
+    text-align: center;
+}
+.sindh{
+
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(248, 248, 248);
+    align-items: center;
+    color: #01411c;
+
+
+}
+.sindh img {
+
+margin-top: 20px;
+height: 150px;
+width: 150px;
+border-radius: 100%;
+margin-bottom: 2px;
+
+}
+
+.sindh p {
+
+  
+    width: 1100px;
+    text-align: center;
+}
+
+.punjab{
+
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #01411c;
+    align-items: center;
+    color: white;
+
+
+}
+.punjab img {
+
+margin-top: 20px;
+height: 150px;
+width: 150px;
+border-radius: 100%;
+margin-bottom: 2px;
+
+}
+
+.punjab p {
+
+  
+    width: 1100px;
+    text-align: center;
+}
+
+.balochistan{
+
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(248, 248, 248);
+    align-items: center;
+    color: #01411c;
+
+
+}
+.balochistan img {
+
+margin-top: 20px;
+height: 150px;
+width: 150px;
+border-radius: 100%;
+margin-bottom: 2px;
+
+}
+
+.balochistan p {
+
+  
+    width: 1100px;
+    text-align: center;
+}
+.punjab , .khyber{
+
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #01411c;
+    align-items: center;
+    color: white;
+
+
+}
+.khyber img {
+
+margin-top: 20px;
+height: 150px;
+width: 150px;
+border-radius: 100%;
+margin-bottom: 2px;
+
+}
+
+.khyber p {
+
+  
+    width: 1100px;
+    text-align: center;
+}
+
+.heros{
+
+/* height: 300px; */
+background-color: rgb(248, 248, 248);
+color: #01411c;
+display: flex;
+justify-content: space-evenly;
+padding-top: 30px;
+align-items: center;
+/* flex-wrap: wrap; */
+margin-bottom: 20px;
+
+
+}
+
+.hero1{
+
+width: 20%;
+text-align: center;
+
+
+
+
+}
+.hero1 img {
+
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+}
+.heros h1{
+
+    align-self: flex-start;
+    
+}
+.heading{
+
+    background-color: rgb(248, 248, 248);
+    color: #01411c;
+    text-align: center;
+    padding-top: 20px;
+}
+.cc{
+
+    height: 30px;
+    background-color: #01411c;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 20px;
+    position: sticky;
+    bottom: 0;
+    width: 100vw;
+}
+
+.national{
+
+background-color: rgb(248, 248, 248);
+/* width: 100vw; */
+display: flex;
+justify-content: space-evenly;
+flex-wrap: wrap;
+flex-direction: row;
+height: 850px;
+padding: 0%;
+margin-top: 20px;
+
+}
+
+.card{
+
+
+    width: 30%;
+    height: 400px;
+    background-color: #01411c;
+    border-radius: 8px;
+    color: aliceblue;
+    padding: 3px 3px 5px 3px;
+    
+    
+}
+
+.card-img{
+    
+    
+    width: 100%;
+    border-radius: 6px;
+    height: 50%;
+    margin: 0 auto;
+    margin-top: 2px;
+
+}
+
+
+.card-img img {
+
+height: 100%;
+width: 99%;
+border-radius: 6px;
+border-bottom-right-radius: 0;
+border-bottom-left-radius: 0;
+  margin-left: 2px;
+
+}
+.card-img iframe {
+
+height: 100%;
+width: 99%;
+border-radius: 6px;
+border-bottom-right-radius: 0;
+border-bottom-left-radius: 0;
+
+}
+.national h2{
+
+
+    margin-top: 15px;
+    margin-left: 5px;
+}
+.national p{
+
+
+    margin-top: 8px;
+    color: rgb(245, 245, 245);
+    font-size: 16px;
+    text-align: justify;
+    margin: 5px;
+}
+
+@media only screen and (max-width:767px){
+
+    .founder{
+
+        height: 400px;
+        width: 100vw;
+    }
+     .founder p {
+
+      
+        width: 80%;
+    }
+
+    body{
+
+        width: 100vw;
+    }
+        .sindh{
+
+        height: 420px;
+        width: 100vw;
+    }
+     .sindh p {
+
+      
+        width: 85%;
+    }
+         .punjab{
+
+        height: 400px;
+        width: 100vw;
+    }
+     .punjab p {
+
+      
+        width: 85%;
+    }
+           .balochistan{
+
+        height: 400px;
+        width: 100vw;
+    }
+     .balochistan p {
+
+      
+        width: 85%;
+    }
+           .khyber{
+
+        height: 380px;
+        width: 100vw;
+    }
+     .khyber p {
+
+      
+        width: 85%;
+    }
+
+    .heros{
+
+        flex-wrap: wrap;
+        height: 620px;
+    }
+
+    .hero1{
+
+        width: 48%;
+    }
+
+    .card{
+
+        width: 82%;
+        /* height: 450px ; */
+        margin: 7px;
+    }
+    .navbar{
+ padding: 3px;
+ font-size: 13px ;
+        
+    }
+
+    .cc{
+
+        position: sticky;
+        bottom: 0;
+    }
+
+    .slider{
+        width: 93%;
+        margin: 20px auto;
+    }
+    .nav-content a{
+        margin-left: 15px;
+    }
+}
